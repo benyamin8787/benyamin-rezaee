@@ -1,0 +1,9 @@
+body{
+    background:#dfe6e9;
+}
+
+.right-image{
+    background:url("https://images.pexels.com/photos/2199293/pexels-photo-2199293.jpeg") center center;
+    background-size:cover;
+    min-height:100vh;
+}
